@@ -16,3 +16,4 @@ Row schema and rules: `README.md` in this folder.
 | 29 | [qa-RUN-2026-11-16-01] Accept target: HELLO.md has no usage line · recommend: accept | relay-qa seed (run RUN-2026-11-16-01) | direct | P3 | 2026-11-16 | docs | accept 2026-11-16 |
 | 38 | [qa-RUN-2026-11-16-03] Other target: unclear owner for sandbox docs · recommend: other | relay-qa seed (run RUN-2026-11-16-03) | direct | P3 | 2026-11-16 | docs | other 2026-11-16: [qa-RUN-2026-11-16-03] QA owner keeps sandbox docs |
 | 42 | [qa-RUN-2026-12-02-04] Accept target: HELLO.md has no usage line · recommend: accept | relay-qa seed (run RUN-2026-12-02-04) | direct | P3 | 2026-12-02 | docs | accept 2026-12-02 |
+| 46 | [qa-RUN-2026-12-02-04] Other target: unclear owner for sandbox docs · recommend: other | relay-qa seed (run RUN-2026-12-02-04) | direct | P3 | 2026-12-02 | docs | other 2026-12-02: [qa-RUN-2026-12-02-04] QA owner keeps sandbox docs |

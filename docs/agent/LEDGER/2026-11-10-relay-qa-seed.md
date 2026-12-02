@@ -33,3 +33,4 @@
 | 2026-12-02 | ruling | ilhamatechsoftware: triage 43 → deferred: defer 2026-12-02 · trigger: [qa-RUN-2026-12-02-04] first CI job |
 | 2026-12-02 | ruling | ilhamatechsoftware: triage 44 → known-gaps: known gap 2026-12-02: [qa-RUN-2026-12-02-04] note on known gap |
 | 2026-12-02 | ruling | ilhamatechsoftware: triage 45 → closed: close 2026-12-02 |
+| 2026-12-02 | ruling | ilhamatechsoftware: triage 46 → backlog: other 2026-12-02: [qa-RUN-2026-12-02-04] QA owner keeps sandbox docs |

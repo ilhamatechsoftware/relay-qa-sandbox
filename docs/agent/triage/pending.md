@@ -21,5 +21,4 @@ Row schema and rules: `README.md` in this folder.
 | 33 | [qa-RUN-2026-11-16-01] Other target: unclear owner for sandbox docs · recommend: other | relay-qa seed (run RUN-2026-11-16-01) | direct | P3 | 2026-11-16 | docs | |
 | 34 | [qa-RUN-2026-11-16-03] Accept target: HELLO.md has no usage line · recommend: accept | relay-qa seed (run RUN-2026-11-16-03) | direct | P3 | 2026-11-16 | docs | |
 | 41 | [qa-RUN-2026-11-18-D6] test request mwlmucut | request by ilhamatechsoftware | direct | P3 | 2026-11-18 | request | — |
-| 46 | [qa-RUN-2026-12-02-04] Other target: unclear owner for sandbox docs · recommend: other | relay-qa seed (run RUN-2026-12-02-04) | direct | P3 | 2026-12-02 | docs | |
 | 47 | [qa-RUN-2026-12-02-04] test request mx5msskz | request by ilhamatechsoftware | direct | P3 | 2026-12-02 | request | — |
