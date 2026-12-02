@@ -29,3 +29,4 @@
 | 2026-11-16 | ruling | ilhamatechsoftware: triage 38 → backlog: other 2026-11-16: [qa-RUN-2026-11-16-03] QA owner keeps sandbox docs |
 | 2026-11-16 | ruling | ilhamatechsoftware: triage 39 → closed: close 2026-11-16 |
 | 2026-11-16 | ruling | ilhamatechsoftware: triage 40 → closed: close 2026-11-16 |
+| 2026-12-02 | ruling | ilhamatechsoftware: triage 42 → backlog: accept 2026-12-02 |
