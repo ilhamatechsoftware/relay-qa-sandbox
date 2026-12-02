@@ -31,3 +31,4 @@
 | 2026-11-16 | ruling | ilhamatechsoftware: triage 40 → closed: close 2026-11-16 |
 | 2026-12-02 | ruling | ilhamatechsoftware: triage 42 → backlog: accept 2026-12-02 |
 | 2026-12-02 | ruling | ilhamatechsoftware: triage 43 → deferred: defer 2026-12-02 · trigger: [qa-RUN-2026-12-02-04] first CI job |
+| 2026-12-02 | ruling | ilhamatechsoftware: triage 44 → known-gaps: known gap 2026-12-02: [qa-RUN-2026-12-02-04] note on known gap |
